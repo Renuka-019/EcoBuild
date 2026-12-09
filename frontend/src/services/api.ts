@@ -1,4 +1,4 @@
-const API_BASE = 'https://ecobuild-ai-x2wb.onrender.com';
+const API_BASE = 'https://ecobuild-backend.onrender.com/api';
 
 function getAuthHeaders(): HeadersInit {
   const token = localStorage.getItem('ecobuild_token');
